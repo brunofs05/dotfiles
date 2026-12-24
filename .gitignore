@@ -22,8 +22,6 @@
 !.config/wofi/**
 !.config/kanshi/
 !.config/kanshi/**
-!.config/fuzzel/
-!.config/fuzzel/**
 !.config/kitty/
 !.config/kitty/**
 
