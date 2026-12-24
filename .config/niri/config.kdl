@@ -137,9 +137,9 @@ binds {
     Alt+Return { spawn "kitty"; }
     Alt+Space { spawn "wofi" "--show" "drun"; }
 
-    Mod+L { spawn "swaylock"; }
+    Mod+L { spawn "noctalia" "msg" "session" "lock"; }
     Mod+F { spawn "firefox"; }
-    Mod+E { spawn "thunar"; }
+    Mod+E { spawn "nautilus"; }
     Mod+P { spawn "bash" "-c" "~/.local/bin/win-p.sh"; }
 
     Mod+S { spawn "kitty" "-c" "/home/brunofs/.config/kitty/kitty-wlctl.conf" "-T" "wifi" "wlctl"; }
@@ -311,13 +311,13 @@ overview {
 }
 
 spawn-at-startup "dbus-update-activation-environment" "--systemd" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP=niri"
-spawn-at-startup "swayidle" "-w" "before-sleep" "swaylock -f"
+// Noctalia cobre bar, wallpaper e lock (também antes de suspender: lock_before_suspend).
+// Removidos por redundância: swayidle, waybar, swaybg.
+spawn-at-startup "noctalia"
 spawn-at-startup "kanshi"
 spawn-at-startup "xwayland-satellite"
-spawn-at-startup "waybar"
 spawn-at-startup "bash" "-c" "~/.local/bin/audio-jack.sh watch"
 // spawn-at-startup "mako"
-spawn-at-startup "swaybg" "-m" "fill" "-i" "/home/brunofs/Pictures/seagull-realesrgan.jpg"
 // spawn-at-startup "gnome-keyring-daemon" "--start" "--components=pkcs11,secrets,ssh"
 
 environment {
