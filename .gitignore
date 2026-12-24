@@ -29,7 +29,6 @@
 !.local/bin/
 !.local/bin/*.sh
 !.local/bin/win-p.sh
-!.local/bin/packages.txt
 
 !.local/state/
 !.local/state/noctalia/
