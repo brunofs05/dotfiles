@@ -33,6 +33,10 @@
 !.local/bin/win-p.sh
 !.local/bin/packages.txt
 
+!.local/state/
+!.local/state/noctalia/
+!.local/state/noctalia/settings.toml
+
 !Pictures/
 !Pictures/lockscreen.png
 !Pictures/wallpaper.jpg
